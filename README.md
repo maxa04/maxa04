@@ -9,7 +9,7 @@ Currently on my journey to become a **Fachinformatiker für Systemintegration**,
 - 👀 Interests: Web development, containerization, network infrastructure, and IT security  
 - 🌱 Currently learning: PHP (advanced), Laravel, Docker, APIs, and system integration  
 - 💞️ Looking to collaborate on: PHP projects, open-source tools, and networking/DevOps projects  
-- 📫 Contact: **[deine-mail@example.com]**  
+- 📫 Contact: **[info@mandreas.net]**  
 - 🌍 Personal project: [mandreas.net](https://mandreas.net)  
 
 ---
